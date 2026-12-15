@@ -31,7 +31,7 @@ The layouts are adapted to provide a consistent and user-friendly browsing exper
 The repository includes desktop, tablet, and mobile design screenshots.
 
 ## Figma Design
-[Add your Figma link here]
+[https://www.figma.com/design/XsUIakqdLiRur3IzeXLldy/week-2?node-id=6-34&t=xlR8T8V6UUSAUvCP-1]
 
 ---
 
