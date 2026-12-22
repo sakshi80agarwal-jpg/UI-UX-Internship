@@ -39,7 +39,7 @@ The website focuses on sophisticated visual presentation, intuitive product disc
 Website design screenshots are available in this repository.
 
 ## Figma Design
-[Add your Figma link here]
+[https://www.figma.com/design/mZGBTbZua3ddSx2sYGlKSg/week--3?node-id=0-1&t=kEKjfjEAhnNPcLMQ-1]
 
 ---
 
